@@ -1,1 +1,19 @@
-node_modules
+# Dependencies
+node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Next.js build output
+.next/
+out/
+
+# Local database and fallback store (created automatically at runtime)
+*.db
+cardiosense_fallback.json
+
+# Environment and OS files
+.env*
+.DS_Store
+Thumbs.db
